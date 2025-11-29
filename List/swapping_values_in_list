@@ -1,0 +1,11 @@
+names = ['james', "mishelle"]
+names[0], names[1] = names[1], names[0]
+print(names) 
+
+for i in names:
+  print(i[0].upper() + i[1:].lower())
+
+#capitalize keyword - make the first letter captial of a string array or list
+
+for i in names:
+  print(i.capitalize())
